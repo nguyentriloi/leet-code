@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/01-arrays-and-hashing" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/02-two-pointers" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/03-sliding-window" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/04-stack" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/05-binary-search" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/06-linked-list" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/07-trees" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/08-backtracking" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/09-heap-priority-queue" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/10-graphs" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/11-dynamic-programming" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/12-bit-manipulation" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/templates" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
